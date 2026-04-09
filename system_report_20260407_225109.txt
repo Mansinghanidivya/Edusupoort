@@ -1,0 +1,21 @@
+======================================================================
+EDUSUPPORT - SYSTEM REPORT
+Generated: 2026-04-07 22:51:09
+======================================================================
+
+SUBJECT PERFORMANCE
+--------------------------------------------------
+Mathematics: Avg 72.5% (Passed: 2, Failed: 0)
+Physics: Avg 66.7% (Passed: 1, Failed: 0)
+Chemistry: No data
+Computer Science: No data
+English: No data
+Biology: No data
+
+TOP STUDENTS
+--------------------------------------------------
+Jane Student: 70.6% avg over 3 quizzes
+
+======================================================================
+END OF REPORT
+======================================================================
